@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B736E82130B7E6ED00702E74 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = B736E82030B7E6ED00702E74 /* Alamofire */; };
+		B736E82430B7E77000702E74 /* netfox in Frameworks */ = {isa = PBXBuildFile; productRef = B736E82330B7E77000702E74 /* netfox */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B736E80230B7E44C00702E74 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B736E82430B7E77000702E74 /* netfox in Frameworks */,
+				B736E82130B7E6ED00702E74 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,8 @@
 			);
 			name = exam1;
 			packageProductDependencies = (
+				B736E82030B7E6ED00702E74 /* Alamofire */,
+				B736E82330B7E77000702E74 /* netfox */,
 			);
 			productName = exam1;
 			productReference = B736E7EB30B7E44900702E74 /* exam1.app */;
@@ -208,6 +217,10 @@
 			);
 			mainGroup = B736E7E230B7E44900702E74;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B736E81F30B7E6ED00702E74 /* XCRemoteSwiftPackageReference "alamofire" */,
+				B736E82230B7E77000702E74 /* XCRemoteSwiftPackageReference "netfox" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B736E7EC30B7E44900702E74 /* Products */;
 			projectDirPath = "";
@@ -293,7 +306,6 @@
 				INFOPLIST_FILE = exam1/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -324,7 +336,6 @@
 				INFOPLIST_FILE = exam1/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -583,6 +594,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B736E81F30B7E6ED00702E74 /* XCRemoteSwiftPackageReference "alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alamofire/alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+		B736E82230B7E77000702E74 /* XCRemoteSwiftPackageReference "netfox" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kasketis/netfox";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.21.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B736E82030B7E6ED00702E74 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B736E81F30B7E6ED00702E74 /* XCRemoteSwiftPackageReference "alamofire" */;
+			productName = Alamofire;
+		};
+		B736E82330B7E77000702E74 /* netfox */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B736E82230B7E77000702E74 /* XCRemoteSwiftPackageReference "netfox" */;
+			productName = netfox;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B736E7E330B7E44900702E74 /* Project object */;
 }
