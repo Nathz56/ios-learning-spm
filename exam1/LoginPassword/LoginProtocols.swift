@@ -12,7 +12,7 @@ protocol LoginPresenterToView: AnyObject {
 //    func showError(error: String)
     func showLoading()
     func hideLoading()
-    func updateAuthType(_ auth: AuthType)
+    func updateTitle(_ auth: AuthType)
 //    func showSuccess()
     
 }
@@ -23,7 +23,6 @@ protocol LoginViewToPresenter: AnyObject {
     var router: LoginPresenterToRouter? { get set }
     var view: LoginPresenterToView? { get set }
         
-//    func updateTitle(_ auth: AuthType)
     func didTapRegisterBtn(username: String, password: String)
 }
 

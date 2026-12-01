@@ -9,6 +9,7 @@ import UIKit
 
 class LoginView: UIViewController, LoginPresenterToView {
     
+    
     var presenter: LoginViewToPresenter?
 
     @IBOutlet weak var titleLbl: UILabel!
@@ -19,7 +20,6 @@ class LoginView: UIViewController, LoginPresenterToView {
     @IBOutlet weak var confirmBtn: UIButton!
     
     private var yoSpinner: YoSpinner?
-    var auth: AuthType?
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -54,27 +54,21 @@ class LoginView: UIViewController, LoginPresenterToView {
         confirmBtn.addTarget(self, action: #selector(onConfirm), for: .touchUpInside)
     }
     
-    func updateAuthType(_ auth: AuthType) {
-        if auth == .login {
-            titleLbl.text = ScreenTitle.loginTtl.rawValue
-            registerBtn.isHidden = true
-        } else if auth == .register {
-            titleLbl.text = ScreenTitle.registerTtl.rawValue
-            loginBtn.isHidden = true
-        }
+    func updateTitle(_ auth: AuthType) {
+        titleLbl.text = auth == .login ? ScreenTitle.loginTtl.rawValue : ScreenTitle.registerTtl.rawValue
     }
     
     @objc func onClickLoginBtn() {
-        updateAuthType(.login)
+        updateTitle(.login)
     }
     
     @objc func onClickRegisterBtn() {
-        updateAuthType(.register)
-//        presenter?.didTapRegisterBtn(username: username, password: password)
+        updateTitle(.register)
     }
     
     @objc func onConfirm() {
-        
+        loginBtn.isHidden = false
+        registerBtn.isHidden = false
     }
 }
 

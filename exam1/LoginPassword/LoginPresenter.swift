@@ -20,8 +20,9 @@ class LoginPresenter: LoginViewToPresenter {
     
     var auth: AuthType = .login
     
-    func getCurrentAuth() {
-        
+    private func getCurrentAuth(_ auth: AuthType) {
+        self.auth = auth
+        view?.updateTitle(auth)
     }
     
     func didTapRegisterBtn(username: String, password: String) {
